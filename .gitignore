@@ -8,3 +8,5 @@ data/raw/
 data/jobs.csv
 data/pool.csv
 outputs/
+archive/
+*.zip

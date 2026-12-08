@@ -63,6 +63,23 @@ class SkillMatchTests(unittest.TestCase):
             with self.assertRaises(FileExistsError):
                 create_pool(self.engine, queries, path)
 
+    def test_baseline_scores_and_order(self):
+        jobs = [
+            {"job_id": "a", "title": "Python", "description": "Python"},
+            {"job_id": "b", "title": "Python", "description": "SQL"},
+            {"job_id": "c", "title": "Java", "description": "SQL"},
+        ]
+        engine = SearchEngine(jobs)
 
+        results = engine.search("Python", mode="baseline")
+
+        self.assertEqual(
+            [result["job"]["job_id"] for result in results],
+            ["a", "b"],
+        )
+        self.assertAlmostEqual(results[0]["score"], 0.6714337561)
+        self.assertAlmostEqual(results[1]["score"], 0.4700036292)
+        self.assertEqual(engine.k1, 1.5)
+        self.assertEqual(engine.b, 0.75)
 if __name__ == "__main__":
     unittest.main()

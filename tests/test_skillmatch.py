@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 from skillmatch.data import load_jobs, SAMPLE
 from skillmatch.search import SearchEngine
-from skillmatch.text import tokenize, extract_skills, expand_query
+from skillmatch.text import tokenize, extract_skills, expand_query, seniority
 from evaluate import metrics, create_pool, read_queries, read_qrels
 from prepare_data import prepare
 
@@ -97,5 +97,42 @@ class SkillMatchTests(unittest.TestCase):
         self.assertAlmostEqual(results[1]["score"], 0.4700036292)
         self.assertEqual(engine.k1, 1.5)
         self.assertEqual(engine.b, 0.75)
+
+    def test_expansion_does_not_split_into_generic_words(self):
+        # "aws" used to expand to "amazon web services", adding "web" and "services".
+        expanded = expand_query("DevOps engineer AWS cloud")
+        self.assertTrue({"web", "services", "amazon"}.isdisjoint(expanded))
+        self.assertIn("aws", extract_skills("Amazon Web Services"))
+
+    def test_v2_vocabulary(self):
+        self.assertIn("langchain", expand_query("software engineer building AI agents with LLMs"))
+        self.assertIn("llm", extract_skills("experience with large language models"))
+        self.assertIn("helpdesk", expand_query("IT help desk"))
+        self.assertIn("ccna", expand_query("Cisco routing and switching"))
+
+    def test_seniority(self):
+        self.assertEqual(seniority("Sr. Data Analyst"), "senior")
+        self.assertEqual(seniority("Junior Data Analyst"), "junior")
+        self.assertEqual(seniority("Software Engineering Intern"), "junior")
+        self.assertEqual(seniority("Senior Associate"), "senior")
+        self.assertIsNone(seniority("Staff Accountant"))
+        self.assertIsNone(seniority("Internal Auditor"))
+
+    def test_seniority_penalty_only_in_enhanced_mode(self):
+        jobs = [
+            {"job_id": "a", "title": "Senior Data Analyst", "description": "SQL dashboards"},
+            {"job_id": "b", "title": "Data Analyst", "description": "SQL dashboards"},
+        ]
+        engine = SearchEngine(jobs)
+        baseline = engine.search("junior data analyst SQL", "baseline")
+        enhanced = engine.search("junior data analyst SQL", "enhanced")
+        # Baseline ignores seniority; enhanced puts the non-senior title first.
+        self.assertEqual({r["job"]["job_id"] for r in baseline}, {"a", "b"})
+        self.assertEqual(enhanced[0]["job"]["job_id"], "b")
+        senior = next(r for r in enhanced if r["job"]["job_id"] == "a")
+        plain = next(r for r in enhanced if r["job"]["job_id"] == "b")
+        self.assertLess(senior["score"], plain["score"])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,7 +1,10 @@
 """In-memory BM25 inverted index and a small enhanced ranking method."""
 from collections import Counter, defaultdict
 from math import log
-from .text import tokenize, expand_query, extract_skills
+from .text import tokenize, expand_query, extract_skills, seniority
+
+# Enhanced mode multiplies the score of a posting whose title level contradicts the query's.
+SENIORITY_PENALTY = 0.7
 
 
 def document_text(job):
@@ -53,6 +56,13 @@ class SearchEngine:
                 scores[job_id] += 0.35 * score
             for job_id in scores:
                 scores[job_id] += 0.5 * len(query_skills & self.skills[job_id])
+            # If the query states a level (e.g., "junior"), demote titles at the opposite level.
+            query_level = seniority(query)
+            if query_level:
+                for job_id in scores:
+                    title_level = seniority(self.jobs[job_id]["title"])
+                    if title_level and title_level != query_level:
+                        scores[job_id] *= SENIORITY_PENALTY
         ranked = sorted(scores, key=lambda job_id: (-scores[job_id], job_id))[:top_k]
         return [{"job": self.jobs[job_id], "score": scores[job_id],
                  "matched_skills": sorted(query_skills & self.skills[job_id])}

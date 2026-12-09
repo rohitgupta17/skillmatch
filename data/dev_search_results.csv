@@ -1,0 +1,136 @@
+query_id,query,dataset,mode,expansion_terms,rank,job_id,title,score,matched_skills
+dev01,Entry level Python machine learning engineer,data/sample_jobs.csv,baseline,,1,s01,Junior Machine Learning Engineer,10.670967983334,machine learning; python
+dev01,Entry level Python machine learning engineer,data/sample_jobs.csv,baseline,,2,s12,Associate AI Engineer,5.530641870671,machine learning; python
+dev01,Entry level Python machine learning engineer,data/sample_jobs.csv,baseline,,3,s16,ML Platform Engineer,5.408251534254,machine learning; python
+dev01,Entry level Python machine learning engineer,data/sample_jobs.csv,baseline,,4,s06,NLP Research Intern,3.329666615299,python
+dev01,Entry level Python machine learning engineer,data/sample_jobs.csv,baseline,,5,s11,Data Engineer,2.313848571817,python
+dev01,Entry level Python machine learning engineer,data/sample_jobs.csv,baseline,,6,s17,Quality Assurance Engineer,1.998542614780,python
+dev01,Entry level Python machine learning engineer,data/sample_jobs.csv,baseline,,7,s07,Embedded Systems Engineer,0.814276174550,
+dev01,Entry level Python machine learning engineer,data/sample_jobs.csv,baseline,,8,s04,Cloud Infrastructure Engineer,0.776057214597,
+dev01,Entry level Python machine learning engineer,data/sample_jobs.csv,baseline,,9,s15,Full Stack Engineer,0.758262272097,
+dev01,Entry level Python machine learning engineer,data/sample_jobs.csv,enhanced,associate; graduate; junior; ml,1,s01,Junior Machine Learning Engineer,12.454751335663,machine learning; python
+dev01,Entry level Python machine learning engineer,data/sample_jobs.csv,enhanced,associate; graduate; junior; ml,2,s12,Associate AI Engineer,8.867406610345,machine learning; python
+dev01,Entry level Python machine learning engineer,data/sample_jobs.csv,enhanced,associate; graduate; junior; ml,3,s16,ML Platform Engineer,7.109573825374,machine learning; python
+dev01,Entry level Python machine learning engineer,data/sample_jobs.csv,enhanced,associate; graduate; junior; ml,4,s06,NLP Research Intern,4.469484393678,python
+dev01,Entry level Python machine learning engineer,data/sample_jobs.csv,enhanced,associate; graduate; junior; ml,5,s11,Data Engineer,2.813848571817,python
+dev01,Entry level Python machine learning engineer,data/sample_jobs.csv,enhanced,associate; graduate; junior; ml,6,s17,Quality Assurance Engineer,2.498542614780,python
+dev01,Entry level Python machine learning engineer,data/sample_jobs.csv,enhanced,associate; graduate; junior; ml,7,s07,Embedded Systems Engineer,0.814276174550,
+dev01,Entry level Python machine learning engineer,data/sample_jobs.csv,enhanced,associate; graduate; junior; ml,8,s04,Cloud Infrastructure Engineer,0.776057214597,
+dev01,Entry level Python machine learning engineer,data/sample_jobs.csv,enhanced,associate; graduate; junior; ml,9,s15,Full Stack Engineer,0.758262272097,
+dev02,Junior developer working with ML,data/sample_jobs.csv,baseline,,1,s01,Junior Machine Learning Engineer,2.239381006654,
+dev02,Junior developer working with ML,data/sample_jobs.csv,baseline,,2,s05,Frontend Developer,2.216882870009,
+dev02,Junior developer working with ML,data/sample_jobs.csv,baseline,,3,s12,Associate AI Engineer,2.053118608750,
+dev02,Junior developer working with ML,data/sample_jobs.csv,baseline,,4,s16,ML Platform Engineer,2.003777974628,
+dev02,Junior developer working with ML,data/sample_jobs.csv,baseline,,5,s09,Backend Software Developer,1.911884971970,
+dev02,Junior developer working with ML,data/sample_jobs.csv,enhanced,associate; entry; learning; level; machine,1,s01,Junior Machine Learning Engineer,5.236371035723,
+dev02,Junior developer working with ML,data/sample_jobs.csv,enhanced,associate; entry; learning; level; machine,2,s12,Associate AI Engineer,4.062409948294,
+dev02,Junior developer working with ML,data/sample_jobs.csv,enhanced,associate; entry; learning; level; machine,3,s16,ML Platform Engineer,3.086819011481,
+dev02,Junior developer working with ML,data/sample_jobs.csv,enhanced,associate; entry; learning; level; machine,4,s05,Frontend Developer,2.216882870009,
+dev02,Junior developer working with ML,data/sample_jobs.csv,enhanced,associate; entry; learning; level; machine,5,s09,Backend Software Developer,1.911884971970,
+dev02,Junior developer working with ML,data/sample_jobs.csv,enhanced,associate; entry; learning; level; machine,6,s06,NLP Research Intern,0.667956400786,
+dev03,Frontend developer using Vue,data/sample_jobs.csv,baseline,,1,s05,Frontend Developer,4.433765740019,
+dev03,Frontend developer using Vue,data/sample_jobs.csv,baseline,,2,s15,Full Stack Engineer,2.788135429781,
+dev03,Frontend developer using Vue,data/sample_jobs.csv,baseline,,3,s09,Backend Software Developer,1.911884971970,
+dev03,Frontend developer using Vue,data/sample_jobs.csv,baseline,,4,s13,DevOps Intern,0.940980313792,
+dev03,Frontend developer using Vue,data/sample_jobs.csv,baseline,,5,s11,Data Engineer,0.918366634689,
+dev03,Frontend developer using Vue,data/sample_jobs.csv,baseline,,6,s04,Cloud Infrastructure Engineer,0.896814353823,
+dev03,Frontend developer using Vue,data/sample_jobs.csv,baseline,,7,s08,Business Intelligence Analyst,0.896814353823,
+dev03,Frontend developer using Vue,data/sample_jobs.csv,baseline,,8,s02,Software Engineering Intern,0.876250457811,
+dev03,Frontend developer using Vue,data/sample_jobs.csv,baseline,,9,s01,Junior Machine Learning Engineer,0.819852931325,
+dev03,Frontend developer using Vue,data/sample_jobs.csv,enhanced,end; front; react,1,s05,Frontend Developer,5.513499339296,
+dev03,Frontend developer using Vue,data/sample_jobs.csv,enhanced,end; front; react,2,s15,Full Stack Engineer,3.759995551980,
+dev03,Frontend developer using Vue,data/sample_jobs.csv,enhanced,end; front; react,3,s09,Backend Software Developer,1.911884971970,
+dev03,Frontend developer using Vue,data/sample_jobs.csv,enhanced,end; front; react,4,s13,DevOps Intern,0.940980313792,
+dev03,Frontend developer using Vue,data/sample_jobs.csv,enhanced,end; front; react,5,s11,Data Engineer,0.918366634689,
+dev03,Frontend developer using Vue,data/sample_jobs.csv,enhanced,end; front; react,6,s04,Cloud Infrastructure Engineer,0.896814353823,
+dev03,Frontend developer using Vue,data/sample_jobs.csv,enhanced,end; front; react,7,s08,Business Intelligence Analyst,0.896814353823,
+dev03,Frontend developer using Vue,data/sample_jobs.csv,enhanced,end; front; react,8,s02,Software Engineering Intern,0.876250457811,
+dev03,Frontend developer using Vue,data/sample_jobs.csv,enhanced,end; front; react,9,s01,Junior Machine Learning Engineer,0.819852931325,
+dev04,Cloud engineer with Azure experience,data/sample_jobs.csv,baseline,,1,s13,DevOps Intern,5.371395024103,azure
+dev04,Cloud engineer with Azure experience,data/sample_jobs.csv,baseline,,2,s11,Data Engineer,3.384422885013,
+dev04,Cloud engineer with Azure experience,data/sample_jobs.csv,baseline,,3,s04,Cloud Infrastructure Engineer,3.304997054595,
+dev04,Cloud engineer with Azure experience,data/sample_jobs.csv,baseline,,4,s16,ML Platform Engineer,1.713074089423,
+dev04,Cloud engineer with Azure experience,data/sample_jobs.csv,baseline,,5,s15,Full Stack Engineer,1.634512729908,
+dev04,Cloud engineer with Azure experience,data/sample_jobs.csv,baseline,,6,s18,Customer Support Specialist,1.043788481611,
+dev04,Cloud engineer with Azure experience,data/sample_jobs.csv,baseline,,7,s08,Business Intelligence Analyst,0.896814353823,
+dev04,Cloud engineer with Azure experience,data/sample_jobs.csv,baseline,,8,s09,Backend Software Developer,0.876250457811,
+dev04,Cloud engineer with Azure experience,data/sample_jobs.csv,baseline,,9,s17,Quality Assurance Engineer,0.856454508771,
+dev04,Cloud engineer with Azure experience,data/sample_jobs.csv,baseline,,10,s07,Embedded Systems Engineer,0.814276174550,
+dev04,Cloud engineer with Azure experience,data/sample_jobs.csv,enhanced,aws; gcp,1,s13,DevOps Intern,5.871395024103,azure
+dev04,Cloud engineer with Azure experience,data/sample_jobs.csv,enhanced,aws; gcp,2,s04,Cloud Infrastructure Engineer,4.542239260812,
+dev04,Cloud engineer with Azure experience,data/sample_jobs.csv,enhanced,aws; gcp,3,s11,Data Engineer,3.384422885013,
+dev04,Cloud engineer with Azure experience,data/sample_jobs.csv,enhanced,aws; gcp,4,s16,ML Platform Engineer,2.971627644646,
+dev04,Cloud engineer with Azure experience,data/sample_jobs.csv,enhanced,aws; gcp,5,s15,Full Stack Engineer,1.634512729908,
+dev04,Cloud engineer with Azure experience,data/sample_jobs.csv,enhanced,aws; gcp,6,s18,Customer Support Specialist,1.043788481611,
+dev04,Cloud engineer with Azure experience,data/sample_jobs.csv,enhanced,aws; gcp,7,s08,Business Intelligence Analyst,0.896814353823,
+dev04,Cloud engineer with Azure experience,data/sample_jobs.csv,enhanced,aws; gcp,8,s09,Backend Software Developer,0.876250457811,
+dev04,Cloud engineer with Azure experience,data/sample_jobs.csv,enhanced,aws; gcp,9,s17,Quality Assurance Engineer,0.856454508771,
+dev04,Cloud engineer with Azure experience,data/sample_jobs.csv,enhanced,aws; gcp,10,s07,Embedded Systems Engineer,0.814276174550,
+dev05,Java backend developer,data/sample_jobs.csv,baseline,,1,s09,Backend Software Developer,6.283329130988,java
+dev05,Java backend developer,data/sample_jobs.csv,baseline,,2,s02,Software Engineering Intern,4.371444159018,java
+dev05,Java backend developer,data/sample_jobs.csv,baseline,,3,s05,Frontend Developer,2.216882870009,
+dev05,Java backend developer,data/sample_jobs.csv,baseline,,4,s15,Full Stack Engineer,1.594700952735,
+dev05,Java backend developer,data/sample_jobs.csv,enhanced,api; back; end,1,s09,Backend Software Developer,7.999969709349,java
+dev05,Java backend developer,data/sample_jobs.csv,enhanced,api; back; end,2,s02,Software Engineering Intern,4.871444159018,java
+dev05,Java backend developer,data/sample_jobs.csv,enhanced,api; back; end,3,s05,Frontend Developer,2.216882870009,
+dev05,Java backend developer,data/sample_jobs.csv,enhanced,api; back; end,4,s15,Full Stack Engineer,1.594700952735,
+dev06,JavaScript frontend developer,data/sample_jobs.csv,baseline,,1,s05,Frontend Developer,8.295719829604,javascript
+dev06,JavaScript frontend developer,data/sample_jobs.csv,baseline,,2,s09,Backend Software Developer,1.911884971970,
+dev06,JavaScript frontend developer,data/sample_jobs.csv,baseline,,3,s15,Full Stack Engineer,1.911884971970,
+dev06,JavaScript frontend developer,data/sample_jobs.csv,enhanced,end; front; react,1,s05,Frontend Developer,9.875453428882,javascript
+dev06,JavaScript frontend developer,data/sample_jobs.csv,enhanced,end; front; react,2,s15,Full Stack Engineer,2.883745094169,
+dev06,JavaScript frontend developer,data/sample_jobs.csv,enhanced,end; front; react,3,s09,Backend Software Developer,1.911884971970,
+dev07,C++ embedded systems engineer,data/sample_jobs.csv,baseline,,1,s07,Embedded Systems Engineer,11.054803987914,c++; embedded systems
+dev07,C++ embedded systems engineer,data/sample_jobs.csv,baseline,,2,s12,Associate AI Engineer,2.867394783300,
+dev07,C++ embedded systems engineer,data/sample_jobs.csv,baseline,,3,s17,Quality Assurance Engineer,0.856454508771,
+dev07,C++ embedded systems engineer,data/sample_jobs.csv,baseline,,4,s11,Data Engineer,0.794707454734,
+dev07,C++ embedded systems engineer,data/sample_jobs.csv,baseline,,5,s16,ML Platform Engineer,0.794707454734,
+dev07,C++ embedded systems engineer,data/sample_jobs.csv,baseline,,6,s04,Cloud Infrastructure Engineer,0.776057214597,
+dev07,C++ embedded systems engineer,data/sample_jobs.csv,baseline,,7,s15,Full Stack Engineer,0.758262272097,
+dev07,C++ embedded systems engineer,data/sample_jobs.csv,baseline,,8,s01,Junior Machine Learning Engineer,0.709458740877,
+dev07,C++ embedded systems engineer,data/sample_jobs.csv,enhanced,,1,s07,Embedded Systems Engineer,12.054803987914,c++; embedded systems
+dev07,C++ embedded systems engineer,data/sample_jobs.csv,enhanced,,2,s12,Associate AI Engineer,2.867394783300,
+dev07,C++ embedded systems engineer,data/sample_jobs.csv,enhanced,,3,s17,Quality Assurance Engineer,0.856454508771,
+dev07,C++ embedded systems engineer,data/sample_jobs.csv,enhanced,,4,s11,Data Engineer,0.794707454734,
+dev07,C++ embedded systems engineer,data/sample_jobs.csv,enhanced,,5,s16,ML Platform Engineer,0.794707454734,
+dev07,C++ embedded systems engineer,data/sample_jobs.csv,enhanced,,6,s04,Cloud Infrastructure Engineer,0.776057214597,
+dev07,C++ embedded systems engineer,data/sample_jobs.csv,enhanced,,7,s15,Full Stack Engineer,0.758262272097,
+dev07,C++ embedded systems engineer,data/sample_jobs.csv,enhanced,,8,s01,Junior Machine Learning Engineer,0.709458740877,
+dev08,Data analyst using R and SQL,data/sample_jobs.csv,baseline,,1,s03,Data Analyst,5.753512976468,sql
+dev08,Data analyst using R and SQL,data/sample_jobs.csv,baseline,,2,s11,Data Engineer,5.354171072709,sql
+dev08,Data analyst using R and SQL,data/sample_jobs.csv,baseline,,3,s08,Business Intelligence Analyst,4.534335081708,sql
+dev08,Data analyst using R and SQL,data/sample_jobs.csv,baseline,,4,s09,Backend Software Developer,3.566703859245,sql
+dev08,Data analyst using R and SQL,data/sample_jobs.csv,baseline,,5,s14,Financial Analyst,1.899605838993,
+dev08,Data analyst using R and SQL,data/sample_jobs.csv,baseline,,6,s13,DevOps Intern,0.940980313792,
+dev08,Data analyst using R and SQL,data/sample_jobs.csv,baseline,,7,s04,Cloud Infrastructure Engineer,0.896814353823,
+dev08,Data analyst using R and SQL,data/sample_jobs.csv,baseline,,8,s02,Software Engineering Intern,0.876250457811,
+dev08,Data analyst using R and SQL,data/sample_jobs.csv,baseline,,9,s15,Full Stack Engineer,0.876250457811,
+dev08,Data analyst using R and SQL,data/sample_jobs.csv,baseline,,10,s01,Junior Machine Learning Engineer,0.819852931325,
+dev08,Data analyst using R and SQL,data/sample_jobs.csv,enhanced,,1,s03,Data Analyst,6.253512976468,sql
+dev08,Data analyst using R and SQL,data/sample_jobs.csv,enhanced,,2,s11,Data Engineer,5.854171072709,sql
+dev08,Data analyst using R and SQL,data/sample_jobs.csv,enhanced,,3,s08,Business Intelligence Analyst,5.034335081708,sql
+dev08,Data analyst using R and SQL,data/sample_jobs.csv,enhanced,,4,s09,Backend Software Developer,4.066703859245,sql
+dev08,Data analyst using R and SQL,data/sample_jobs.csv,enhanced,,5,s14,Financial Analyst,1.899605838993,
+dev08,Data analyst using R and SQL,data/sample_jobs.csv,enhanced,,6,s13,DevOps Intern,0.940980313792,
+dev08,Data analyst using R and SQL,data/sample_jobs.csv,enhanced,,7,s04,Cloud Infrastructure Engineer,0.896814353823,
+dev08,Data analyst using R and SQL,data/sample_jobs.csv,enhanced,,8,s02,Software Engineering Intern,0.876250457811,
+dev08,Data analyst using R and SQL,data/sample_jobs.csv,enhanced,,9,s15,Full Stack Engineer,0.876250457811,
+dev08,Data analyst using R and SQL,data/sample_jobs.csv,enhanced,,10,s01,Junior Machine Learning Engineer,0.819852931325,
+dev09,Node.js backend developer,data/sample_jobs.csv,baseline,,1,s15,Full Stack Engineer,8.546932829083,node.js
+dev09,Node.js backend developer,data/sample_jobs.csv,baseline,,2,s09,Backend Software Developer,3.506585924704,
+dev09,Node.js backend developer,data/sample_jobs.csv,baseline,,3,s05,Frontend Developer,2.216882870009,
+dev09,Node.js backend developer,data/sample_jobs.csv,baseline,,4,s02,Software Engineering Intern,1.594700952735,
+dev09,Node.js backend developer,data/sample_jobs.csv,enhanced,api; back; end,1,s15,Full Stack Engineer,9.046932829083,node.js
+dev09,Node.js backend developer,data/sample_jobs.csv,enhanced,api; back; end,2,s09,Backend Software Developer,4.723226503065,
+dev09,Node.js backend developer,data/sample_jobs.csv,enhanced,api; back; end,3,s05,Frontend Developer,2.216882870009,
+dev09,Node.js backend developer,data/sample_jobs.csv,enhanced,api; back; end,4,s02,Software Engineering Intern,1.594700952735,
+dev10,Data analyst building Power BI dashboards,data/sample_jobs.csv,baseline,,1,s08,Business Intelligence Analyst,8.702080950270,power bi
+dev10,Data analyst building Power BI dashboards,data/sample_jobs.csv,baseline,,2,s03,Data Analyst,6.305785842268,
+dev10,Data analyst building Power BI dashboards,data/sample_jobs.csv,baseline,,3,s11,Data Engineer,2.395866503151,
+dev10,Data analyst building Power BI dashboards,data/sample_jobs.csv,baseline,,4,s14,Financial Analyst,1.899605838993,
+dev10,Data analyst building Power BI dashboards,data/sample_jobs.csv,baseline,,5,s09,Backend Software Developer,1.594700952735,
+dev10,Data analyst building Power BI dashboards,data/sample_jobs.csv,enhanced,,1,s08,Business Intelligence Analyst,9.202080950270,power bi
+dev10,Data analyst building Power BI dashboards,data/sample_jobs.csv,enhanced,,2,s03,Data Analyst,6.305785842268,
+dev10,Data analyst building Power BI dashboards,data/sample_jobs.csv,enhanced,,3,s11,Data Engineer,2.395866503151,
+dev10,Data analyst building Power BI dashboards,data/sample_jobs.csv,enhanced,,4,s14,Financial Analyst,1.899605838993,
+dev10,Data analyst building Power BI dashboards,data/sample_jobs.csv,enhanced,,5,s09,Backend Software Developer,1.594700952735,

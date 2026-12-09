@@ -12,8 +12,8 @@ RELATED = {
     "swe": ["software engineer", "software developer"],
     "software engineer": ["software developer"],
     "software developer": ["software engineer"],
-    "backend": ["back end", "api"], "frontend": ["front end", "react"],
-    "cloud": ["aws", "azure", "gcp"], "aws": ["amazon web services"],
+    "backend": ["back end", "api"], "frontend": ["front end"],
+    "aws": ["amazon web services"],
     "nlp": ["natural language processing"],
     "natural language processing": ["nlp"],
     "data visualization": ["tableau", "power bi"],
@@ -23,6 +23,13 @@ RELATED = {
 }
 
 SKILLS = ["python", "java", "javascript", "typescript", "c++", "c#", ".net", "sql", "r", "react", "html", "css", "node.js", "spring boot", "aws", "azure", "gcp", "docker", "kubernetes", "linux", "git", "spark", "pandas", "tableau", "power bi", "excel", "machine learning", "deep learning", "natural language processing", "tensorflow", "pytorch", "statistics", "data visualization", "networking", "embedded systems", "verilog", "testing", "rest api"]
+
+# Equivalent names share one skill identity for both queries and postings.
+SKILL_ALIASES = {
+    "ml": "machine learning",
+    "nlp": "natural language processing",
+    "amazon web services": "aws",
+}
 
 
 def tokenize(text):
@@ -45,4 +52,8 @@ def expand_query(query):
 
 
 def extract_skills(text):
-    return {skill for skill in SKILLS if contains_phrase(text, skill)}
+    """Return canonical skills, counting an alias and its full name only once."""
+    skills = {skill for skill in SKILLS if contains_phrase(text, skill)}
+    skills.update(canonical for alias, canonical in SKILL_ALIASES.items()
+                  if contains_phrase(text, alias))
+    return skills

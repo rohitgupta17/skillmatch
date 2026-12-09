@@ -18,6 +18,11 @@ class SkillMatchTests(unittest.TestCase):
         self.assertEqual(tokenize("A C++ and C# .NET developer"), ["c++", "c#", ".net", "developer"])
         self.assertNotIn("java", extract_skills("JavaScript"))
         self.assertIn("python", extract_skills("Python and SQL"))
+        self.assertEqual(
+            extract_skills("ML, machine learning, NLP, natural language processing, AWS, Amazon Web Services"),
+            {"machine learning", "natural language processing", "aws"},
+        )
+        self.assertEqual(extract_skills("HTML XML NLPtools AWSome"), {"html"})
 
     def test_bm25(self):
         results = self.engine.search("C++ embedded systems firmware")
@@ -30,6 +35,17 @@ class SkillMatchTests(unittest.TestCase):
         self.assertIn("learning", expand_query("ML"))
         self.assertGreater(len(self.engine.search("ML", "enhanced")), len(self.engine.search("ML")))
         self.assertIn("python", self.engine.search("Python ML", "enhanced")[0]["matched_skills"])
+        self.assertIn("machine learning", self.engine.search("Python ML", "enhanced")[0]["matched_skills"])
+
+    def test_frontend_does_not_assume_react(self):
+        for query in ("frontend developer", "Frontend developer using Vue"):
+            with self.subTest(query=query):
+                self.assertNotIn("react", expand_query(query))
+
+    def test_cloud_does_not_assume_provider(self):
+        for query in ("cloud engineer", "Cloud engineer with Azure experience"):
+            with self.subTest(query=query):
+                self.assertTrue({"aws", "azure", "gcp"}.isdisjoint(expand_query(query)))
 
     def test_metrics(self):
         score = metrics(["a", "b"], {"a": 2, "b": 0}, 2)
@@ -63,6 +79,23 @@ class SkillMatchTests(unittest.TestCase):
             with self.assertRaises(FileExistsError):
                 create_pool(self.engine, queries, path)
 
+    def test_baseline_scores_and_order(self):
+        jobs = [
+            {"job_id": "a", "title": "Python", "description": "Python"},
+            {"job_id": "b", "title": "Python", "description": "SQL"},
+            {"job_id": "c", "title": "Java", "description": "SQL"},
+        ]
+        engine = SearchEngine(jobs)
 
+        results = engine.search("Python", mode="baseline")
+
+        self.assertEqual(
+            [result["job"]["job_id"] for result in results],
+            ["a", "b"],
+        )
+        self.assertAlmostEqual(results[0]["score"], 0.6714337561)
+        self.assertAlmostEqual(results[1]["score"], 0.4700036292)
+        self.assertEqual(engine.k1, 1.5)
+        self.assertEqual(engine.b, 0.75)
 if __name__ == "__main__":
     unittest.main()

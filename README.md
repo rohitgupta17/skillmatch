@@ -1,6 +1,6 @@
 # SkillMatch: An Intelligent Job Posting Search Engine
 
-CS410 Final Project — Rohit Gupta, Ellie Fulkerson, Michael Solomon.
+CS410 Final Project — Rohit Gupta, Ellie Fulkerson, Michael Cheung.
 
 SkillMatch retrieves job postings from natural-language descriptions of a user's skills and interests. It compares a BM25 baseline against BM25 with lightweight query expansion and skill matching, evaluated on 5,000 real LinkedIn job postings.
 
